@@ -1,5 +1,5 @@
 The LSFN Game System is broken down into 4 main parts:
-* [The Environment (ENV)](The Environment (ENV))
+* [[The Environment (ENV)]]The Environment (ENV)
 * The Ship (SHIP)
 * The Interface (INT)
 * The Player
