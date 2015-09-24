@@ -2,4 +2,4 @@ Welcome to LSFN's design wiki! All thinking concerning the design of the project
 
 * [[Brainstorming]]
 * Design
-** [[Game System Overview]]
+*     [[Game System Overview]]
