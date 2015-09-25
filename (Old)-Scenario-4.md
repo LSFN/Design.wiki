@@ -1,0 +1,17 @@
+=You encounter a derelict ship= 
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="background-color: #ff0000; font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">RED ALERT SIREN ON</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Loot it</span>**</span>
+** <span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Dealing with survivors? (ie: Kill / rescue / turn into space hamsters / ...)</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Destroy it</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Repair it</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">creates a new commandable ship</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">remote control or command like in RTS</span>**</span>
+** <span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Dealing with survivors...</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Answer its distress call in a humanitarian manner</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Rescue survivors</span>**</span>
+*** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Quarantine to ensure no spies/bombs/dangerous materials</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Accidentally get boarded by an alien parasite</span>**</span>
+*** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">see Alien / Prometheus for details</span>**</span>
+**** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">DO NOT follow the given quarantine advice.</span>**</span>
+**** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">FOLLOW QUARANTINE PROCEDURES</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Note its location and sell coordinates as intel to another ship</span>**</span>
