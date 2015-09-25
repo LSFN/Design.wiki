@@ -1,0 +1,6 @@
+=You push a load of people out of the airlock= 
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium;"><span style="vertical-align: baseline;">Captain gains reputation as a bastard</span></span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium;"><span style="vertical-align: baseline;">Affects trading/hiring</span></span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium;"><span style="vertical-align: baseline;">Risks mutiny from the redshirts/passengers</span></span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium;"><span style="vertical-align: baseline;">Airlock may become stuck/develop a leak</span></span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium;"><span style="vertical-align: baseline;">Makes an enemy of the family/friends of the people put out</span></span>**</span>
