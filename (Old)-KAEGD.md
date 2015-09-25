@@ -1,0 +1,2 @@
+=Description= 
+KAEGD stands for Kill Anything and Everything in that General Direction and is usually pronounced "caged". Does what it says on the tin. A large cone expanding from the front of the weapon's delivery aperture is more-or-less removed from existence courtesy of several thousand trillion temporally mis-aligned tau-neutrinos. 
