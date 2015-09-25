@@ -1,0 +1,2 @@
+=Description= 
+Flakchaff is a countermeasure deployed by ships to prevent incoming missiles from reaching the ship. Larger missiles will need to be countered with a considerable amount more Flakchaff than smaller missiles. The effect Flakchaff has on a missile varies' in most cases the missile will simply detonate however, in some cases, the missile will re-target itself and may even start chasing an enemy ship.
