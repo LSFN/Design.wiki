@@ -1,0 +1,22 @@
+=You are flying through normal empty space= 
+* **<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Actually fly</span>**
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">3d environment</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Plot warp course</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Scan interesting areas</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Optimise ship configuration</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">upgrades</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">power flow</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">coolant flow</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Repair damage</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Detect on board events</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Spies/espionage</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Random engineering fuckups (blown power coupling)</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Communicate with far off places</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Negotiate for docking rights</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Intel on attacks/local events</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Acquire knowledge</span>**</span>
+*** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">quests</span>**</span>
+*** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">upgrade/tech path unlocks</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Hold court martials</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Once again, your weapon’s officer nuked the ally ship :<</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">You suspect a them of being a cylon!</span>**</span>
