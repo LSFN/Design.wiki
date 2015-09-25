@@ -1,0 +1,8 @@
+=One of the crew may be a saboteur= 
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Find out who it is / how many there are</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Monitor crew activities</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Check logs/computer records</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">He / She confesses</span>**</span>
+*** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Obtain information on the saboteur’s motive</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Throw them in the brig</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Repair damage from sabotage</span>**</span>
