@@ -1,6 +1,6 @@
 The protocol for Alpha 0.2 is quite different from the last one. Specifically the new features of network liveness testing and subcribable sub-messages.
 
-[[image:protocol.jpg]]
+![Protocol](http://i.imgur.com/X37lBy8.jpg)
 
 ==Liveness testing== 
 The time tested method of PING-PONG will be used for liveness testing; each packet will have a field for whether the message is a PING-PONG type message. It is first the responsibility of the server to declare itself alive to its clients. To declare itself as live, the server will set a message's PING field and send a packet. It is the client's responsibility to respond to this. It will set the PONG field of a message and send it to the server. This is all in case the server / client are not communicating rapidly; in game there would be near constant communication and so PING-PONGs will rarely be sent if at all. To facilitate this, the networking of both client and server will record the time of when it last sent or received a message from the other. If the difference between the times recorded surpasses some threshold, a PING-PONG is performed. If it passes another, larger, threshold a disconnect is assumed and the connection is closed.
