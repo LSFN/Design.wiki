@@ -1,0 +1,20 @@
+=You have worked hard to have a fully upgraded fleet at your disposal and you are now orbiting the enemy home planet= 
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="background-color: #ff0000; font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">RED ALERT SIREN ON</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Deal with defences</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Hack</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Destroy</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Avoid</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">It’s the only way to be sure...</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Nuke them into surrender</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Damage their shipbuilding capacity</span>**</span>
+** <span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Damage vital areas</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Plow your ship(s) into the surface for massive damage</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Probably not massively effective</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Destroy the entire planet</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">enjoy your new asteroid field</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Blockade</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Hold the planet to ransom</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Enslave the planet for cheap labour</span>**</span>
+* <span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Set their neighbouring planets on them </span>
+** <span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">ally with them (neighbours)</span>
+** <span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">manipulate and confuse them</span>
