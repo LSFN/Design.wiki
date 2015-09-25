@@ -1,0 +1,2 @@
+===Description=== 
+Probably better described as "kinetic weapons". Guns fire projectiles in the desired direction. The projectiles have mass and take time to travel across space. This means that it is harder to get the projectiles to connect with a moving target unlike [[Lasers]].
