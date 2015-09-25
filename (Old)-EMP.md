@@ -1,0 +1,2 @@
+=Description= 
+EMP stands for Electro Magnetic Pulse and is a weapon mainly used for disabling electronics and computer systems. An EMP causes no physical harm to a ship but can disable many ship functions, most notably, [[Shields]]. An EMP can be delivered as a warhead (see [[Missiles]]). 
