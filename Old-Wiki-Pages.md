@@ -1,3 +1,10 @@
 These old pages are listed here until they can be re-homed under a different heading.
 * [[(Old) AI Ships]]
 * [[(Old) Alpha v0.1 Protocol]]
+* [[(Old) Alpha v0.1]]
+* [[(Old) Alpha v0.2 Protocol]]
+* [[(Old) Alpha v0.2]]
+* [[(Old) Boarding]]
+* [[(Old) Brainstorming]]
+* [[(Old) Build Scripts]]
+* [[(Old) Build Server]]
