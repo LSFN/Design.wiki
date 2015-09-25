@@ -1,0 +1,20 @@
+==You encounter some Wibbly-Wobbly Timey-Wimey Stuff== 
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="background-color: #ff0000; font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">RED ALERT SIREN ON</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Work out what it is (It’s a white hole.)</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Is it dangerous?</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Is it useful?</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Does it “do” anything?</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">SCIENCE IT</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Scan it</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Follow where it goes</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Enter inside it</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Harvest it for resources</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">It reacts to the ship’s presence</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">It “scans” you</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">It causes damage</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">It communicates with you</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">It hides</span>**</span>
+* <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">It is sentient</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Trade</span>**</span>
+** <span style="font-family: Arial; font-size: 15px; vertical-align: baseline;">**<span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">Diplomacy</span>**</span>
+** <span style="font-family: 'Times New Roman'; font-size: medium; vertical-align: baseline;">**Attack it**</span>
