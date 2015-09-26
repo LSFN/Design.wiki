@@ -1,1 +1,3 @@
+Gameplay occurs both inside and outside of the LSFN software.
+
 It is envisioned that games will have a significant number of interactions directly between the players themselves as they will sit in the same physical space, communicating game information to one another. They will probably also be engaged in some form of role play. Therefore the game will be designed around the understanding that a fair portion of the gameplay doesn't occur in the software and is beyond the software's control. That does not mean, however, that the players' actions are beyond the software's _influence_.
