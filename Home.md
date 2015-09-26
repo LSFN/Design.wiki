@@ -3,6 +3,10 @@ Welcome to LSFN's design wiki! All thinking concerning the design of the project
 * [[Brainstorming]]
 * Design
     * [[Game System Overview]]
+    * Software
+        * [[The Interface (INT)]]
+        * [[The Ship (SHIP)]]
+        * [[The Environment (ENV)]]
     * Protocols
         * INT to SHIP
         * SHIP to ENV
