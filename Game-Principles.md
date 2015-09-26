@@ -4,5 +4,5 @@ These principles describe the desired qualities of LSFN. They do not describe ga
 2. No player shall be bored by their role in the game.
 3. The software shall "just work" without lengthy technical configuration.
 4. The gameplay shall adhere to all known science as a foundation but is free to extend into pseudoscience.
-5. [[The bridge of a ship is a sealed space which no physical in-game object can enter or damage.|Sealed Bridge]]
+5. [[The bridge of a ship is a sealed space which no in-game object can enter or damage.|Sealed Bridge]]
 6. [[The game shall be customisable so that players can build their dream bridge.|Dream Bridges]]
