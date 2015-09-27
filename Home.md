@@ -2,7 +2,6 @@ Welcome to LSFN's design wiki! All thinking concerning the design of the project
 
 * [[Game Principles]]
 * [[Brainstorming]]
-* Design
 * [[Game System Overview]]
 * Software
     * [[The Interface (INT)]]
