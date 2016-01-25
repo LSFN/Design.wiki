@@ -2,7 +2,7 @@ ENV manages all of the game's state. It knows about everything in the universe a
 
 # Game States
 
-The first game format we support is session based games. At the highest level, the game consists of three states:
+The first game format we support is session based games. At the highest level, the game consists of four states:
 1. Lobby
 2. Setup
 3. Play
