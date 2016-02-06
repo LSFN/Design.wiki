@@ -20,6 +20,6 @@ In this phase, the ENV performs all setup of the game universe that it needs to 
 
 The game is played in this phase. The game can end on any condition specified in the lobby phase. If connections to SHIPs are lost in this phase, the ENV shall pause the game and listen for their reconnection. If disconnected SHIPs remain disconnected for too long, the remaining SHIPs are asked if the game should proceed without them. All SHIPs must agree to either continue or return to the lobby phase before anything happens. If during this decision, the disconnected SHIP(s) reconnect, the game of course proceeds.
 
-## Wind-down
+## Cleanup
 
 The results of the game are passed to the SHIPs, and system resources used by the game are cleared up for the next game. Once this is done, the ENV automatically enters the lobby phase and with all the still connected SHIPs.
