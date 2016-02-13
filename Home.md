@@ -5,8 +5,8 @@ Welcome to LSFN's design wiki! All thinking concerning the design of the project
 * [[Game System Overview]]
 * Software
     * [[Interfaces]]
-    * [[Ships]]
-    * [[Environments]]
+    * [[Ship Server]]
+    * [[Environment Server]]
 * Protocols
     * Interface - Ship
     * Ship - Environment
