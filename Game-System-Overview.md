@@ -6,11 +6,11 @@ The LSFN Game System is broken down into 4 main parts:
 
 LSFN breaks from the traditional client-server model by introducing the user-client-server-server model. The players are the users, the interfaces are the clients the users interacts with, the ships are the local ship servers, and the environment is the remote (or possibly local) game server. They interface with one another in that sequence. These are explained more below.
 
-# [[Enviroment Server]]
+# [[Environment Server]]
 
 This can be considered to be very close to "the game server" in the traditional client game model. It holds the single source of truth for game state. It is responsible for the simulation of the game universe and everything in it. Many ship servers will connect to a single envrionment server. 
 
-# [[Ship Servers]]
+# [[Ship Server]]
 
 Each ship server is closely linked to the in-game concept of a ship. It acts mainly as a network hub, connecting as a client to a single envrionment server and also acting as a server to multiple interfaces. interfaces will subscribe to the ship server for pieces of information about the ship's state and the ship server will pipe this information out to all the subscribe interfaces. The ship server is not the storage location for the ship's state, that is stored on the envrionment server (because it is the single source of truth). Input comes from the interfaces and is piped immediately to the envrionment server, output comes from the envrionment server and is piped immediately to subscribed interfaces.
 
