@@ -1,6 +1,6 @@
 The LSFN Game System is broken down into 4 main parts:
 * [[Environment Server]]
-* [[Ship Servers]]
+* [[Ship Server]]
 * [[Interfaces]]
 * [[Players]]
 
